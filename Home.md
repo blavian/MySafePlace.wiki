@@ -1,4 +1,4 @@
-Welcome to the My_Safe_PLace wiki! 
+Welcome to the My_Safe_Place wiki! 
 
 # My_Safe_Place
 
