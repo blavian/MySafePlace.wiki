@@ -6,69 +6,56 @@
 
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
   * When I'm on the `/signup` page:
-    * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the sign-up form.
-      * So that I can seamlessly access the site's functionality
-  * When I enter invalid data on the sign-up form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-    * So that I can try again without needing to refill forms I entered valid data into.
+    * I would like to be able to enter my email, username, and password on a a sign-up form
+    * I would like the website to log me in once I finished signing up.
+      * So that I can use the site.
 
 ### Log in
 
-* As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
+* As a registered and unauthorized user, I want to be able to log in to the website via the navbar and/or  a log-in form.
   * When I'm on the `/login` page:
-    * I would like to be able to enter my email and password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the lob-up form.
-      * So that I can seamlessly access the site's functionality
-  * When I enter invalid data on the log-up form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-      * So that I can try again without needing to refill forms I entered valid data into.
-
+    * I would like to be able to enter my email and password on the log-in form
+    * I would like the website to log me in after I enter my information on the log-in form.
+      * So that I can access the site
 ### Demo User
 
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
-  * When I'm on either the `/signup` or `/login` pages:
-    * I can click on a Demo User button to log me in and allow me access as a normal user.
-      * So that I can test the site's features and functionality without needing to stop and enter credentials.
-
+* As an unregistered and unauthorized user, I would like to be able to test the site before deciding whether I want to sign-up
+  * When I'm on either the `/signup` page
+    * I can click on a Demo User button to log me in and allow me access to the site.
+      * So that I can test put the site's functionality and make an informed decision about whether I would like to sign-up to the site
 ### Log Out
 
-* As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
+* As a logged in user, I want to be able to  log out via a log out button on the nav bar
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
-      * So that I can easily log out to keep my information secure.
+    * I can log out of my account and be redirected to the homepage
+      * So that I can log in again whenever I want to be able to access the site.
 
-## FauxTweets
+## Positive Affirmations
 
-### Create FauxTweets
+### Create Positive Affirmations
 
-* As a logged in user, I want to be able to post new FauxTweets.
-  * When I'm on the `/new-fauxtweet` page:
-    * I can write and submit a new FauxTweet.
-      * So that I can share my thoughts and memes with my friends.
+* As a logged in user, I want to be able to post positive affirmations.
+  * When I'm on the `/new-affirmation` page:
+    * I can write and submit a new Positive Affirmation.
+      * So that I can later view a list of positive attributes about myself.
 
-### Viewing FauxTweets
+### Viewing Positive Affirmations
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent FauxTweets.
-  * When I'm on the `/fauxtweets` page:
-    * I can view the ten most recently posted FauxTweets.
-      * So that I can read and interact with the thoughts and memes of my friends.
+* As a logged in user, I want to be able to view al of my positive affirmations.
+  * When I'm on the `/affirmations` page:
+    * I can view all of my positive affirmations that I posted
+      * So that I can get a boost to my self-esteem by reading positive attributes about myself.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
-  * When I'm on the `/fauxtweets/:id` page:
-    * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+### Updating Positive Affirmations
 
-### Updating FauxTweets
+* As a logged in user, I want to be able to edit my affirmations by clicking an Edit button next to the affirmations that were created
+  * When I'm on the `/affirmation`, `/affirmation/:id`, or `/users/:id/affirmations` pages:
+    * I can click on the  "Edit" button to update the positive affirmation to accurately reflect how I currently feel. 
+      * So that I can fix any  spelling mistakes that I make in my affirmation.
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
+### Deleting Positive Affirmations
+* As a logged in user, I want to be able to delete my affirmations by clicking a Delete button next to the affirmations that were created
+  * When I'm on the `/affirmation`, `/affirmation/:id`, or `/users/:id/affirmations` pages:
+    * I can click on the  "Delete" button to delete the positive affirmation to accurately reflect how I currently feel. 
+    * So that I will not have to view an affirmation that I do not currently believe in
 
-### Deleting FauxTweets
-
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
